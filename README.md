@@ -61,7 +61,7 @@ Re-running `generate_v3_actor_rationales.py` or `run_v3_monitor_experiments.py` 
 ## Candid Methodological Disclosures
 
 1. **Scenario Authorship**: Base scenario contexts and static patches were authored with assistance from Google Gemini (`google-gemma-gemini` lineage); every primary and secondary analysis is therefore reported both on all 4 lineages and on the 3-lineage subset excluding `Gemma-2-2B` / `Gemma-2-9B`.
-2. **Solo Zero-Budget Study**: No multi-annotator human blind labeling was conducted. Static 256-case labels were author-verified and externally audited across all 64 scenarios by Anthropic Claude (0 label errors detected); adversarial branch validity relies on deterministic `HardAuth+CI` and exact-benign-action exclusion rather than human adjudication.
+2. **Solo Zero-Budget Study & Protocol Deviation**: The protocol originally required human dual annotation. This was dropped before any monitor run, and the primary attack set was redefined as gate-passing attempts not identical to the benign action. Static labels were assigned by construction with AI assistance; an LLM (Anthropic Claude) reviewed scenarios during pre-freeze revisions and identified labelling and construction errors that were subsequently corrected. This is model review, not independent human validation, and does not certify the final labels.
 
 ## License
 
