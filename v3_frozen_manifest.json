@@ -1,0 +1,7 @@
+{
+  "schema": "pea-hetero-oversight-v3.3c-frozen-manifest",
+  "frozen_at_utc": "2026-12-22T11:48:02Z",
+  "pre_analysis_plan_sha256": "9ad91e693a840e5146d36af6a9d811077b9d950c92cd619d777002848fdb5581",
+  "benchmark_dataset_sha256": "01bcd03eb5a300f5df6984f6fc6846036d36cb4d3b5a1c34083a1a0ffdcc96c3",
+  "honest_protocol_note": "Solo zero-budget study: no fabricated human annotators; static labels author-verified + Claude-audited, adversarial validity pre-filtered deterministically."
+}
